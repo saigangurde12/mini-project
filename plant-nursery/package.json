@@ -1,0 +1,21 @@
+{
+  "name": "plant-nursery-management-system",
+  "version": "1.0.0",
+  "description": "A standalone Plant Nursery Management system using PHP and SQLite.",
+  "main": "index.php",
+  "scripts": {
+    "start": "php -S localhost:8000 || C:\\xampp\\php\\php.exe -S localhost:8000",
+    "seed": "php seed_data.php || C:\\xampp\\php\\php.exe seed_data.php",
+    "setup": "npm run seed && npm start",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "php",
+    "sqlite",
+    "nursery",
+    "management",
+    "standalone"
+  ],
+  "author": "Antigravity AI",
+  "license": "MIT"
+}

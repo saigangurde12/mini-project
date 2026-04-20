@@ -1,0 +1,21 @@
+# Sessions and temporary storage
+sessions/*
+!sessions/.gitkeep
+
+# Local database
+# We include the database.sqlite in the repo if it's meant to be a standalone template
+# database.sqlite
+
+# System and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+node_modules/
+npm-debug.log*
+
+# PHP specific
+error_log
+php_errors.log
+composer.lock
+vendor/

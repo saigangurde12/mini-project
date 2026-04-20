@@ -1,0 +1,9 @@
+{
+  "name": "plant-nursery-root",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "npm start --prefix plant-nursery",
+    "seed": "npm run seed --prefix plant-nursery",
+    "setup": "npm run setup --prefix plant-nursery"
+  }
+}
